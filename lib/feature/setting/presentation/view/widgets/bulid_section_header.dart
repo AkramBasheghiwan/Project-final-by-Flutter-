@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../../../core/utils/app_colors.dart';
+
 class BuildSectionHeader extends StatelessWidget {
   const BuildSectionHeader({super.key, required this.title});
   final String title;
@@ -13,7 +15,7 @@ class BuildSectionHeader extends StatelessWidget {
         style: const TextStyle(
           fontSize: 14,
           fontWeight: FontWeight.bold,
-          color: Colors.grey,
+          color: AppColors.greyColor,
         ),
       ),
     );

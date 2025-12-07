@@ -115,15 +115,15 @@ class _FavoritesViewState extends State<FavoritesView> {
                   IconButton(
                     onPressed: () {
                       final targetedItem = favoriteProduct[index];
-                      int targetedIndex = favoriteProduct.indexOf(targetedItem);
+                      int targetedIndex = dummyProducts.indexOf(targetedItem);
                       setState(() {
-                        favoriteProduct[targetedIndex] =
-                            favoriteProduct[targetedIndex].copyWith(
+                        dummyProducts[targetedIndex] =
+                            dummyProducts[targetedIndex].copyWith(
                               isFavorit:
-                                  !favoriteProduct[targetedIndex].isFavorit,
+                                  !dummyProducts[targetedIndex].isFavorit,
                             );
                         debugPrint(
-                          favoriteProduct[targetedIndex].isFavorit.toString(),
+                          dummyProducts[targetedIndex].isFavorit.toString(),
                         );
                         favoriteProduct.remove(targetedItem);
                       });

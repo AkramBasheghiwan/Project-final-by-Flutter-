@@ -45,12 +45,12 @@ class ProductDetailViewBody extends StatelessWidget {
             alignment: Alignment.topCenter,
             height: size.height * 0.5,
             width: double.infinity,
-            decoration: BoxDecoration(color: AppColors.greyColor2),
+            decoration: BoxDecoration(color: AppColors.blackColor),
             child: AspectRatio(
               aspectRatio: 1,
               child: Image.asset(
                 product.imageUrl,
-                height: size.height * 0.35,
+                height: size.height * 0.4,
                 fit: BoxFit.contain,
               ),
             ),

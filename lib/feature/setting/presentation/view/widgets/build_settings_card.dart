@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../../../../core/utils/app_colors.dart';
+
 class BuildSettingsCard extends StatelessWidget {
   const BuildSettingsCard({super.key, required this.children});
   final List<Widget> children;
@@ -8,7 +10,7 @@ class BuildSettingsCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: AppColors.whiteColor,
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(

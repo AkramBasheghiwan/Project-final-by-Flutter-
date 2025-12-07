@@ -39,7 +39,7 @@ class _MainNavigationState extends State<MainNavigation> {
         currentIndex: _selectedIndex,
         onTap: _onItemTapped,
         selectedItemColor: AppColors.primaryColor,
-        unselectedItemColor: Colors.grey,
+        unselectedItemColor: AppColors.greyColor,
         showUnselectedLabels: true,
         items: const [
           BottomNavigationBarItem(

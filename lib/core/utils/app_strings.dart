@@ -5,6 +5,7 @@ class AppStrings {
   static const String noFavoriteItemsFound = 'No Favorite Items Found!';
   static const String dummyDescription =
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.';
+
   static const String addToCart = 'Add To Cart';
   static const String popularProduct = 'Popular Products';
   static const String seeAll = 'see all';
@@ -41,7 +42,7 @@ class AppStrings {
   static const String logout = 'Log Out';
   // Profile Strings
   static const String userName = 'Akram Ali'; // اسم افتراضي
-  static const String userEmail = 'user@example.com';
+  static const String userEmail = 'basheghiwan@gmail.com';
   static const String myOrders = 'My Orders';
   static const String favorites = 'Favorites';
   static const String addresses = 'Addresses';

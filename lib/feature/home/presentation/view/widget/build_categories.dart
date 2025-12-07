@@ -19,15 +19,14 @@ class BuildCategories extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         child: Container(
+          padding: const EdgeInsets.all(6),
           height: MediaQuery.of(context).size.height * 0.1,
           width: MediaQuery.of(context).size.width * 0.2,
           decoration: BoxDecoration(
             color: AppColors.blackColor,
             borderRadius: BorderRadius.circular(12),
-            image: DecorationImage(
-              image: AssetImage(categoriesImageList[itemIndex].image),
-            ),
           ),
+          child: Image.asset(categoriesImageList[itemIndex].image),
         ),
       ),
     );

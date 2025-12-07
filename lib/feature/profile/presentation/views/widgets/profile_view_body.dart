@@ -1,6 +1,7 @@
 import 'package:e_commerce_app/core/utils/app_colors.dart';
 import 'package:e_commerce_app/core/utils/app_strings.dart';
 import 'package:e_commerce_app/feature/profile/presentation/views/widgets/buid_info_card.dart';
+import 'package:e_commerce_app/feature/profile/presentation/views/widgets/build_profile_header.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/cupertino.dart'; // For iOS styling
 
@@ -10,46 +11,47 @@ class ProfileViewBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.whiteColor, // نفس الخلفية الرمادية الفاتحة
+      backgroundColor: AppColors.whiteColor,
       appBar: AppBar(
         title: Text(
           AppStrings.profile,
-          style: TextStyle(fontWeight: FontWeight.bold, color: Colors.black),
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: AppColors.blackColor,
+          ),
         ),
         centerTitle: true,
-        backgroundColor: Colors.transparent,
+        backgroundColor: AppColors.transparentColor,
         elevation: 0,
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
-            // قسم صورة الملف الشخصي
             const SizedBox(height: 10),
-            _buildProfileHeader(),
+            const BuildProfileHeader(),
             const SizedBox(height: 30),
 
-            // البطاقة الأولى: القائمة الرئيسية
             BuidInfoCard(
               children: [
                 _buildNavigationTile(
                   title: AppStrings.myOrders,
                   icon: Icons.shopping_bag_rounded,
-                  iconColor: Colors.orange,
+                  iconColor: AppColors.orangeColor,
                   onTap: () {},
                 ),
                 _buildDivider(),
                 _buildNavigationTile(
                   title: AppStrings.favorites,
                   icon: Icons.favorite_rounded,
-                  iconColor: Colors.pink,
+                  iconColor: AppColors.pinkColor,
                   onTap: () {},
                 ),
                 _buildDivider(),
                 _buildNavigationTile(
                   title: AppStrings.addresses,
                   icon: Icons.location_on_rounded,
-                  iconColor: Colors.blue,
+                  iconColor: AppColors.blueColor,
                   onTap: () {},
                 ),
               ],
@@ -57,7 +59,6 @@ class ProfileViewBody extends StatelessWidget {
 
             const SizedBox(height: 20),
 
-            // البطاقة الثانية: تسجيل الخروج
             BuidInfoCard(
               children: [
                 ListTile(
@@ -65,12 +66,15 @@ class ProfileViewBody extends StatelessWidget {
                     horizontal: 16,
                     vertical: 4,
                   ),
-                  leading: _buildIcon(Icons.logout_rounded, Colors.red),
+                  leading: _buildIcon(
+                    Icons.logout_rounded,
+                    AppColors.primaryColor,
+                  ),
                   title: const Text(
                     AppStrings.logout,
                     style: TextStyle(
                       fontWeight: FontWeight.w600,
-                      color: Colors.red, // جعل النص أحمر للتمييز
+                      color: AppColors.primaryColor,
                     ),
                   ),
                   onTap: () {},
@@ -80,61 +84,6 @@ class ProfileViewBody extends StatelessWidget {
           ],
         ),
       ),
-    );
-  }
-
-  // --- Helper Widgets (نفس الأدوات المستخدمة سابقاً للحفاظ على التناسق) ---
-
-  Widget _buildProfileHeader() {
-    return Column(
-      children: [
-        Stack(
-          children: [
-            Container(
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                border: Border.all(color: Colors.white, width: 4),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withOpacity(0.1),
-                    blurRadius: 10,
-                    offset: const Offset(0, 5),
-                  ),
-                ],
-              ),
-              child: const CircleAvatar(
-                radius: 60,
-                backgroundColor:
-                    Colors.grey, // يمكن استبدالها بصورة NetworkImage
-                child: Icon(Icons.person, size: 70, color: Colors.white),
-              ),
-            ),
-            // أيقونة تعديل صغيرة فوق الصورة
-            Positioned(
-              bottom: 0,
-              right: 0,
-              child: Container(
-                padding: const EdgeInsets.all(8),
-                decoration: const BoxDecoration(
-                  color: Colors.blueAccent,
-                  shape: BoxShape.circle,
-                ),
-                child: const Icon(Icons.edit, size: 20, color: Colors.white),
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 16),
-        const Text(
-          AppStrings.userName,
-          style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
-        ),
-        const SizedBox(height: 4),
-        const Text(
-          AppStrings.userEmail,
-          style: TextStyle(fontSize: 14, color: Colors.grey),
-        ),
-      ],
     );
   }
 
@@ -152,7 +101,7 @@ class ProfileViewBody extends StatelessWidget {
       trailing: const Icon(
         CupertinoIcons.chevron_forward,
         size: 18,
-        color: Colors.grey,
+        color: AppColors.greyColor,
       ),
     );
   }

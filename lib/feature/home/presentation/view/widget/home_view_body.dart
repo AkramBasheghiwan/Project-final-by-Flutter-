@@ -57,24 +57,9 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               ),
 
               SizedBox(height: size.height * 0.024),
+
               BuilCarsouselSlider(),
-              // FlutterCarousel.builder(
-              //   options: FlutterCarouselOptions(
-              //     height: size.height * 0.15,
-              //     aspectRatio: 16 / 9,
-              //     viewportFraction: 1.0,
-              //     autoPlayCurve: Curves.fastOutSlowIn,
-              //     // viewportFraction: 1.0,
-              //     enlargeCenterPage: true,
-              //     showIndicator: true,
-              //     slideIndicator: CircularSlideIndicator(),
-              //     autoPlay: true,
-              //   ),
-              //   itemCount: listCarsoleImages.length,
-              //   itemBuilder:
-              //       (BuildContext context, int itemIndex, int pageViewIndex) =>
-              //           Carsouselwidege(itemIndex: itemIndex),
-              // ),
+
               SizedBox(height: size.height * 0.024),
 
               SizedBox(

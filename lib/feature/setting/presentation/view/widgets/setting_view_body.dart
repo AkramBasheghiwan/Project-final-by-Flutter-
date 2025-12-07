@@ -49,7 +49,7 @@ class SettingViewBody extends StatelessWidget {
                 title: AppStrings.language,
                 subtitle: AppStrings.languageSubtitle,
                 icon: Icons.language,
-                iconColor: Colors.orange,
+                iconColor: AppColors.orangeColor,
                 onTap: () {},
               ),
             ],
@@ -66,7 +66,7 @@ class SettingViewBody extends StatelessWidget {
               BuildNavigationTile(
                 title: AppStrings.privacySecurity,
                 icon: Icons.lock,
-                iconColor: Colors.green,
+                iconColor: AppColors.greenColor,
                 onTap: () {},
               ),
               _buildDivider(),
